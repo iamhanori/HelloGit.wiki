@@ -3,3 +3,6 @@
 
 ## 하울보고가세요
 ![howl044](https://user-images.githubusercontent.com/80873494/227065083-fa5da4c0-b15b-4232-b293-6dc1e5cb2e26.jpg)
+
+- [먼지보기](./Wiki/SecondPage.md)
+- [[SecondPage]]
